@@ -1,0 +1,9 @@
+flutter_native_splash:
+#ios & android below 12
+  color: "#ffffff"  ##====================================[REQUIRED]==========
+
+  image: assets/images/Splash Screen.png
+
+  fullscreen: true                # default false
+ 
+  android_12:
